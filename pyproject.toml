@@ -5,7 +5,7 @@ description = "GitHub MCP Demo with LangGraph + Azure GPT-4o + Langfuse"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "langchain>=0.3.25",
+    "langchain>=1.3.9",
     "langchain-core>=0.3.62",
     "langchain-openai>=0.3.18",
     "langfuse>=2.60.7",
